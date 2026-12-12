@@ -1,0 +1,60 @@
+====================================================================
+GOOGLE PLAY STORE LISTING & BUILD PACKAGE - RETRO SNAKE LCD
+====================================================================
+
+1. APP DETAILS (Copy-Paste into Play Console)
+--------------------------------------------------------------------
+App Name (Max 30 chars):
+Retro Snake LCD
+
+Short Description (Max 80 chars):
+Classic monochrome LCD snake game with 4 styles, 9 speeds & retro 8-bit sounds!
+
+Full Description:
+Relive the golden era of classic handheld gaming with Retro Snake LCD!
+
+Designed with an authentic monochrome pixel display, tactile round D-pad controls, and retro 8-bit sound effects, Retro Snake LCD brings simple, addictive arcade fun right to your phone.
+
+KEY FEATURES:
+- 4 Exciting Game Styles:
+  * Classic: Open arena with classic screen wrap-around.
+  * Walls: Full outer border challenge.
+  * Box: Outer walls plus inner barriers.
+  * Tunnel: Corner obstacles with 4 wrap-around side tunnels.
+- 9 Adjustable Speed Levels: Start comfortably at Level 1 or test your reflexes up to Level 9.
+- 3 LCD Backlight Themes: Switch anytime between Classic Green, Warm Amber, and Dark Neon.
+- Ergonomic One-Handed Controls: Spacious round directional arrow buttons with a center Pause/Resume button, plus swipe and keyboard support.
+- Bonus Critters & High Scores: Catch timed bonus critters for extra points and beat your saved local high score.
+- 100% Offline Play: No internet connection required after installation.
+
+Category: Game -> Arcade
+Tags: Arcade, Casual, Offline, Retro, Single player
+Content Rating: Everyone (PEGI 3 / IARC 3+)
+Ads Declaration: No, my app does not contain ads
+Data Safety: No user data collected or shared with third parties
+
+2. INCLUDED GRAPHIC ASSETS IN THIS ZIP
+--------------------------------------------------------------------
+- icon-512.png          -> Play Store High-Res App Icon (512 x 512 px)
+- icon-192.png          -> PWA / Android Launcher Icon (192 x 192 px)
+- feature-graphic.png   -> Play Store Feature Graphic (1024 x 500 px)
+- screenshot-gameplay.png -> Play Store Phone Screenshot (1080 x 1920 px)
+- privacy-policy.html   -> Host this file (e.g. on GitHub Pages) and paste its URL in Play Console
+
+3. HOW TO BUILD ANDROID .AAB FILE (CAPACITOR COMMANDS)
+--------------------------------------------------------------------
+Run these commands in a new folder on your PC (requires Node.js & Android Studio):
+
+  npm init -y
+  npm install @capacitor/core @capacitor/cli @capacitor/android
+  npx cap init "Retro Snake LCD" "com.retrosnakelcd.game" --web-dir www
+
+Now copy index.html, manifest.json, sw.js, icon-192.png, and icon-512.png into the "www" folder, then run:
+
+  npx cap add android
+  npx cap sync android
+  npx cap open android
+
+In Android Studio:
+  Build -> Generate Signed Bundle / APK -> Android App Bundle (.aab)
+====================================================================
